@@ -1,0 +1,449 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ellipse</title>
+    <!-- bootstrap  -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
+    <!-- style css  -->
+    <link rel="stylesheet" href="style.css">
+    <!-- googel font  -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <!-- font awesome  -->
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css" integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+</head>
+<body>
+    <div class="loading position-fixed top-0 start-0 end-0 " id="loading">
+        <div class="container d-flex justify-content-center align-items-center h-100">
+            <span></span>
+        </div>
+    </div>
+    <div id="gear" class="icon-card position-fixed">
+        <i  class="fa-solid fa-gear"></i>
+    </div>
+    <div class="setting-card position-fixed top-0" id="settingscard">
+        <div class="box imgs">
+            <h3 class="fs-4 text-capitalize text-center text-white pt-5">Random Img</h3>
+            <div class="choose w-75 mx-auto d-flex justify-content-between my-3 align-items-center">
+                <div id="yes">YES</div>
+                <div id="no">No</div>
+            </div>
+        </div>
+    </div>
+    <div id="joinpage" class="d-none d-md-inline-block">
+        <div class="container">
+            <form action="get">
+                <div class="fs-3 text-white text-capitalize" id="close">x</div>
+                
+                    
+                        <input type="text" placeholder=" Your Name : " required>
+                    
+                        <input type="email" placeholder=" Your Email : " required>
+                
+                        <input type="tel" placeholder=" Your Phone : " required>
+                        <input type="text" placeholder=" Your location : " required>
+                    <button type="submit">Send</button>
+                
+                
+        </div>
+    </div>
+    <header class=" position-fixed active">
+        <div class="container pt-2 d-flex justify-content-between align-items-center">
+            <div class="logo d-flex justify-content-between align-items-center">
+                <a href="#home">
+                    <img src="./img/Ellipse 12.svg" alt="">
+                </a>
+                <i id="bars" class="fa-solid fa-bars d-inline-block d-md-none text-white"></i>
+            </div>
+            <ul class="nav" color="#f1f1f1" id="nav">
+                <li class="mx-3"><a class=" text-white" href="#home">Home</a></li>
+                <li class=" mx-3"><a class="" href="#about">About</a></li>
+                <li class=" mx-3"><a class="" href="#Join">Services</a></li>
+                <li class=" mx-3"><a class="" href="#contact">Contact</a></li>
+            </ul>
+            <div class="btns d-none d-md-inline-block">
+            <div id="joinnow" class="btn"><a>Join Now</a></div>
+            </div>
+        </div>
+    </header>
+    <section id="home" class=" d-flex justify-content-start align-items-center">
+        <div class="overlay"></div>
+        <div class="container mt-lg-5 pt-5 text-center text-lg-start" data-aos="zoom-in" data-aos-duration="2000" >
+            <h1 class=" text-white  fw-bold"></h1>
+            <p class="  text-white-50 fs-6 py-3 text-center text-lg-start w-100">At Power World Gyms, we believe that fitness is not <br> just a destination; it's a journey towards a healthier</p>
+            <div class="btn"><a href="#">Get Started</a></div>
+            <div class="links my-5">
+                <i  data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500" class="fa-brands fa-twitter text-white mx-2"></i>
+                <i data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500" class="fa-brands fa-facebook text-white mx-2"></i>
+                <i data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500" class="fa-brands fa-instagram text-white mx-2" ></i>
+                <i data-aos="fade-up" data-aos-duration="1000" data-aos-delay="500" class="fa-brands fa-tiktok text-white mx-2"></i>
+            </div>
+        </div>
+    </section>
+    <section id="small" class="small bg-black mt-3">
+        <div class="container">
+            <div class="row g-3 text-center">
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3><span data-num="5" class="number">0</span>+</h3>
+                    <p>Years of Service</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3><span data-num="10" class="number">0</span>+</h3>
+                    <p>Certified Trainers</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3><span data-num="768" class="number">0</span>+</h3>
+                    <p>Happy Members</p>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3">
+                    <h3><span data-num="95" class="number">0</span>%</h3>
+                    <p>Customer Satisfaction</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="about" class=" my-5">
+        <div class="container">
+            <div class="heading text-center" data-aos="zoom-out" data-aos-duration="1500" data-aos-delay="100" >
+                <h2>Why Choose Us </h2>
+                <p class="text-black-50">Exercise is defined as any physical activity that makes your <br> muscles work and requires your body to burn calories.</p>
+            </div>
+            <div class="row">
+                <div class="col-md-7 col-12">
+                    <div class="row">
+                        <div class="col-12 flex-column flex-md-row text-center d-flex align-items-center align-items-md-start" >
+                            <div class="abt1 w-100" data-aos="zoom-in" data-aos-duration="1500" data-aos-delay="100">
+                            <img src="./img/g1.svg" class="my-3 my-md-1 mx-0 mx-md-1" alt="">
+                            <div class="content">
+                                <h3 class=" fs-5">Improved Physical Health</h3>
+                                <p class="text-black-50">Regular exercise can lead to enhanced cardiovascular health, stronger muscles and bones, improved flexibility, and increased endurance. </p>
+                            </div>
+                            </div>
+                        </div>
+                        <div class="col-12">
+                            <div class="row">
+                                <div data-aos="fade-right" data-aos-duration="1000" data-aos-delay="100" class="col-md-6 col-12 flex-column flex-md-row text-center text-md-start d-flex align-items-center align-items-md-start">
+                                    <img class="my-3 my-md-0 mx-md-1 mx-0" src="./img/g2.svg" alt="">
+                                    <div class="content">
+                                        <h3 class="fs-5">Enhanced Mental Health</h3>
+                                        <p class="  text-black-50">Exercise releases endorphins, often referred to as the 'feel-good' hormones, which can elevate mood and reduce feelings of stress,</p>
+                                    </div>
+                                </div>
+                                <div data-aos="fade-left" data-aos-duration="1000" data-aos-delay="100" class="col-md-6 col-12 flex-column flex-md-row text-center text-md-start   d-flex align-items-md-start align-items-center">
+                                    <img src="./img/g3.svg" class=" my-3 my-md-0 mx-0 mx-md-1" alt="">
+                                    <div class="content">
+                                        <h3 class="fs-5">Increased Energy Levels</h3>
+                                        <p class="text-black-50">Regular physical activity improves blood circulation and oxygen delivery to the body, resulting in increased energy levels and reduced fatigue</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-5 col-12 h-100">
+                    <div class="row">
+                        <div class="col-md-6 col-12 text-center text-md-start" data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100">
+                            <img class="img-fluid"  src="./img/about2.svg" alt="">
+                            <img   class="img-fluid" src="./img/about1.svg" alt="">
+                        </div>
+                        <div class="col-6 d-none d-md-inline-block" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="200">
+                            <img class="img-fluid" src="./img/about3.svg" alt="">
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="row g-1">
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100"  class="col-lg-2 d-none d-lg-inline-block">
+                    <img src="./img/coash1.svg" class=" img-fluid" alt="">
+                </div>
+                <div data-aos="fade-down" data-aos-duration="1000" data-aos-delay="200" class="col-lg-3 col-md-6 col">
+                    <img src="./img/coash2.svg" class="img-fluid" alt="">
+                </div>
+                <!-- <div class="col"></div> -->
+                <div data-aos="flip-left" data-aos-duration="1500" data-aos-delay="300" class=" col-md-6 ms-lg-5 pt-lg-3 pt-5 text-center text-md-start">
+                    <div class=" text-black-50">Are you looking for a Mentor?</div>
+                    <h2 class="fs-2 my-2 fw-medium">Coaches</h2>
+                    <p class=" my-3 text-black-50">stronger version of yourself. We are dedicated to empowering you on this transformative journey with our state-of-the-art facilities, regardless of your fitness level or goals.</p>
+                    <div href="" class="btn2 btn my-2"><a href="">Explore More</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="trainers">
+        <div class="container">
+            <div class="heading text-center" data-aos="zoom-out" data-aos-duration="1500" data-aos-delay="200">
+                <h2>Meet Our Trainers</h2>
+                <p class=" text-black-50">Lorem ipsum dolor sit amet, consectetur adipiscing elit,<br> sed do eiusmod tempor incididunt ut labore et</p>
+            </div>
+            <div class="row g-3">
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100" class="col-md-3 d-none d-md-inline-block">
+                    <img src="./img/Frame.svg" class="img-fluid" alt="">
+                </div>
+                <div data-aos="fade-down" data-aos-duration="1000" data-aos-delay="100" class="col-md-6 mx-auto">
+                    <img src="./img/Frame (1).svg" class="img-fluid" alt="">
+                    
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100" class="col-md-3 d-none d-md-inline-block">
+                    <img src="./img/Frame (2).svg" class="img-fluid" alt="">
+                </div>
+                <div data-aos="fade-down" data-aos-duration="1000" data-aos-delay="100" class="col-md-5">
+                    <img src="./img/Frame (3).svg" class="img-fluid" alt="">
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="100" class="col-md-3 d-none d-md-inline-block">
+                    <img src="./img/Frame (4).svg" class=" img-fluid" alt="">
+                </div>
+                <div data-aos="fade-down" data-aos-duration="1000" data-aos-delay="100" class="col-md-4">
+                    <img src="./img/Frame (5).svg" class="img-fluid" alt="">
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="Join" class="py-5">
+        <div class="container">
+            <div  class="heading d-flex py-3 justify-content-between align-items-center flex-column flex-md-row text-center text-md-start">
+                <div class="left" data-aos="flip-right" data-aos-duration="1000" data-aos-delay="300">
+                    <p>Pricing Plan</p>
+                    <h2 class="text-uppercase">Join Today</h2>
+                </div>
+                <div class="right qactive d-flex align-items-center" data-aos="flip-left" data-aos-duration="1000" data-aos-delay="300">
+                    <div class="mon  mx-1" id="mon"><div class="position-relative">Monthly</div></div>
+                    <div class="year qactive active  mx-1" id="year"><div class="position-relative">Yearly</div></div>
+                </div>
+            </div>
+
+            <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="50" class="row  ms-lg-5  g-md-3 cards-item active">
+                <div class="col-8 mx-auto col-md-5 col-lg-3 box p-2 mx-md-4 my-2 my-md-0">
+                    <span>Beginner Plan</span>
+                    <h3 class="fs-4 fw-bold my-2">Rs<span data-num="1000">0</span><sub class="fs-6 fw-medium">/year</sub></h3>
+                    <p class="text-black-50 fs-6">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <div class="btn btn2 w-100"><a href="">Choosen Now</a></div>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="50" class="col-8 mx-auto col-md-5 col-lg-3 box p-2 mx-md-4 my-2 my-md-0">      
+                    <span>Premium  Plan</span>
+                                        <h3 class="fs-4 fw-bold my-2">Rs.<span data-num="3000">0</span><sub class="fs-6 fw-medium">/year</sub></h3>
+                                                            <p class="text-black-50 fs-6">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+                                                            <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                                                            <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                                                            <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                                                            <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                                                            <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                                        <div class="btn btn2 w-100"><a href="">Choosen Now</a></div>
+
+
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="50" class="col-8 mx-auto col-md-5 col-lg-3 box p-2 mx-md-4 my-2 my-md-0 mx-md-2">               
+                    <span>Premium  Plan</span>
+                    <h3 class="fs-4 fw-bold my-2">Rs.<span data-num="5000">0</span><sub class="fs-6 fw-medium">/year</sub></h3>
+                    <p class="text-black-50 fs-6">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <div class="btn btn2 w-100"><a href="">Choosen Now</a></div>
+                    
+                </div>
+            </div>
+            <div class="cards-item row ms-lg-5 g-md-3">
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="50" class="col-8 mx-auto col-md-5 col-lg-3 box p-2 mx-md-4 my-2 my-md-0 mx-md-2">               
+                    <span>Beginner  Plan</span>
+                    <h3 class="fs-4 fw-bold my-2">Rs.300<sub class="fs-6 fw-medium">/month</sub></h3>
+                    <p class="text-black-50 fs-6">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <div class="btn btn2 w-100"><a href="">Choosen Now</a></div>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="50" class="col-8 mx-auto col-md-5 col-lg-3 box p-2 mx-md-4 my-2 my-md-0 mx-md-2">               
+                    <span>Premium  Plan</span>
+                    <h3 class="fs-4 fw-bold my-2">Rs.500<sub class="fs-6 fw-medium">/month</sub></h3>
+                    <p class="text-black-50 fs-6">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <div class="btn btn2 w-100"><a href="">Choosen Now</a></div>
+                </div>
+                <div data-aos="fade-up" data-aos-duration="1000" data-aos-delay="50" class="col-8 mx-auto col-md-5 col-lg-3 box p-2 mx-md-4 my-2 my-md-0 mx-md-2">               
+                    <span>Premium  Plan</span>
+                    <h3 class="fs-4 fw-bold my-2">Rs.700<sub class="fs-6 fw-medium">/month</sub></h3>
+                    <p class="text-black-50 fs-6">Lorem ipsum dolor sit amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt </p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <p><span><i class="fa-solid fa-check"></i></span>Lorem ipsum dolor sit amet.</p>
+                    <div class="btn btn2 w-100"><a href="">Choosen Now</a></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="opinions">
+        <div class="container">
+            <div class="heading d-flex justify-content-between align-items-center flex-column flex-md-row text-center text-md-start">
+                <div>
+                    <span class="text-black-50">Reviews</span>
+                    <h3 class="text-uppercase fs-2">Your Opinions</h3>
+                </div>
+                <div class="btn btn2"><a href="">+ Explore More</a></div>
+            </div>
+            <div class="row imgs">
+                <div class="col-6 col-md-6">
+                    <div class="row">
+                    <div class="col-12 col-md-6">
+                        <div class=" w-100 d-flex flex-row flex-md-column justify-content-between align-items-center">
+                        <img data-aos="fade-down" data-aos-duration="1000" class="w-50 mx-md-0 mx-5" src="./img/1.svg" alt="">
+                        <img data-aos="fade-up" data-aos-duration="1000" class="w-50 mx-md-0 mx-5" src="./img/2.svg" alt="">
+                        </div>
+                    </div>
+                    <div class="col-12 col-md-6 d-none d-md-inline-block">
+                        <img data-aos="fade-up" data-aos-duration="1000" class="w-50" src="./img/3.svg" alt="">
+                        <img data-aos="fade-down" data-aos-duration="1000" class="w-50" src="./img/4.svg" alt="">
+                    </div>
+                    </div>
+                </div>
+                <div class="col-8 mx-auto col-md-6">
+                    <div class="box active">
+                        <h4>Sameh Anwer</h4>
+                        <div class="icons">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-black-50 ">Lorem ipsum dolor sit, amet consectetur adipisicing elit. Perferendis, aspernatur eaque suscipit nesciunt illo corrupti aliquam nostrum ipsam nobis iusto, facere reprehenderit excepturi laudantium officia id, quisquam provident rem mollitia.</p>
+                </div>
+                <div class="box" data-aos="flip-left" data-aos-duration="1000" >
+                    <h4>Salma Elsayed</h4>
+                    <div class="icons">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-black-50"> Lorem ipsum dolor sit amet consectetur adipisicing elit. Minima doloribus quis laborum quae quas blanditiis a! Voluptas modi quibusdam distinctio sint harum soluta itaque? Obcaecati quod maiores aperiam doloribus architecto.
+                        </p>    
+                    </div>
+                    <div class="box">
+                        <h4>Ahmed Ebrahim</h4>
+                        <div class="icons">
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                            <i class="fa-solid fa-star"></i>
+                        </div>
+                        <p class="text-black-50">Lorem ipsum dolor sit amet, consectetur adipisicing elit. Nobis vel, earum error, rerum maxime maiores fugit necessitatibus sunt beatae eius exercitationem blanditiis est obcaecati sit praesentium nisi animi excepturi dolore?</p>
+                    </div>
+                    <div class="box ">
+                        <h4>Mostafa Salma</h4>
+                        <div class="icons">
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                        <i class="fa-solid fa-star"></i>
+                    </div>
+                    <p class="text-black-50">Lorem ipsum dolor sit amet consectetur adipisicing elit. Culpa praesentium asperiores error laboriosam laudantium, porro harum cum at non nemo voluptate! Eum amet dolores natus enim mollitia expedita quod deserunt.</p>
+
+                </div>
+                </div>
+            </div>
+            <div class="btns text-center">
+                <div class="btn btn2 mx-3" id="prev" >
+                  <a class="z-2">&lt;</a>
+                </div>
+                <div class="btn btn2 mx-3" id="next">
+                    <a class="z-2">&gt;</a>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section id="contact" class="my-5">
+        <div class="conatiner d-flex justify-content-center align-items-center">
+            <div data-aos="flip-left" data-aos-duration="1500" class="d-flex justify-content-between flex-column align-items-center w-100 mt-5">
+                <span class="d-block text-white-50 mt-5 fs-4">Call Us Now</span>
+                <h3 class="fs-3 text-white ">+94 77 788 1537</h3>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="row">
+                <div class=" col-12 col-md-6 col-lg-4 text-center">
+                    <div class="img w-50 mx-auto">
+                        <img class="img-fluid" src="./img/Ellipse 12.svg" alt="">
+                    </div>
+                    <div class="content">
+                        <p class="my-4">© 2025 by Chamith Fitness Gyms</p>
+                        <p class="my-2">chamithfitness@gmail.com</p>
+                        <div class="icons my-2" data-aos="fade-down" data-aos-duration="1000" data-aos-delay="200">
+                            <a>
+                                <i  class="fa-brands fa-twitter text-black-50 mx-2"></i>
+                            </a>
+                            <a>
+                                <i  class="fa-brands fa-facebook text-black-50 mx-2"></i>
+                            </a>
+                            <a>
+                                <i  class="fa-brands fa-tiktok text-black-50 mx-2"></i>
+                            </a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 text-center my-3">
+                    <h3>Quick Links</h3>
+                    <!-- <ul> -->
+                        <span class="my-1 d-block"><a class="fs-6  text-black-50" href="#home">Home</a></span>
+                        <span class="my-1 d-block"><a class="fs-6  text-black-50" href="#about">About</a></span>
+                        <span class="my-1 d-block"><a class="fs-6  text-black-50" href="#Join">Services</a></span>
+                        <span class="my-1 d-block"><a class="fs-6  text-black-50" href="#contact">Contact</a></span>
+                    <!-- </ul> -->
+                </div>
+                <div class="col-12 col-md-6 col-lg-3 text-center my-3">
+                    <h3 class="fs-4 text-black text-center ms-3">Branches</h3>
+                    <ul>
+                        <li class="fs-6 text-black-50 text-center my-1">Galle</li>
+                        <li class="fs-6 text-black-50 text-center my-1">Kurunduwaththa</li>
+                        <li class="fs-6 text-black-50 text-center my-1">Kottawa</li>
+                        <li class="fs-6 text-black-50 text-center my-1">Mathara</li>
+                    </ul>
+                </div>
+                <div class="col-12 col-md-6 col-lg-2 text-center my-3">
+                    <h3 class="fs-5 text-capitalize">Lorem, ipsum</h3>
+                    <ul>
+                        <li><span class="my-1 text-black-50">Lorem, ipsum .</span></li>
+                        <li><span class="my-1 text-black-50">Lorem, ipsum.</span></li>
+                        <li><span class="my-1 text-black-50">Lorem ipsum.</span></li>
+                        <li><span class="my-1 text-black-50">lorem</span></li>
+                        <li><span class="my-1 text-black-50">Lorem ipsum.</span></li>
+                    </ul>
+                </div>
+            </div>
+            </div>
+        </div>
+    </footer>
+    <script src="./main.js"></script>
+    <!-- aos animation  -->
+     <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+          AOS.init();
+    </script>
+    <!-- pure counter -->
+     <script src="https://cdn.jsdelivr.net/npm/@srexi/purecounterjs@1.5.0/dist/purecounter_vanilla.min.js"></script>
+</body>
+</html>
